@@ -1,0 +1,38 @@
+# Environment variables
+.env
+
+# Google Sheets credentials
+credentials.json
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# FAISS index files
+*.index
+*.faiss
+
+# VS Code
+.vscode/
+
+# pyenv
+.python-version
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

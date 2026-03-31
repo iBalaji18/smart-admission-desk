@@ -1,0 +1,554 @@
+=============================================================
+GREENFIELD COLLEGE OF ARTS, SCIENCE, TECHNOLOGY & MANAGEMENT
+Admission Information Guide – Academic Year 2025–2026
+Affiliated to Anna University | Approved by AICTE | NAAC A+ Accredited
+=============================================================
+
+-----------------------------------------------------------
+ABOUT THE COLLEGE
+-----------------------------------------------------------
+Greenfield College of Arts, Science, Technology & Management is a premier autonomous
+institution located in the heart of Chennai, Tamil Nadu. Established in 1995, the college
+has grown into one of the most sought-after institutions in South India, offering a wide
+range of undergraduate, postgraduate, and research programs.
+
+Affiliation   : Anna University, Chennai
+Approval      : All India Council for Technical Education (AICTE)
+Accreditation : NAAC 'A+' Grade | NBA Accredited (Engineering Programs)
+Campus        : No. 45, IT Expressway, Sholinganallur, Chennai – 600119
+Website       : www.greenfieldcollege.edu.in
+Email         : admissions@greenfieldcollege.edu.in
+Phone         : +91-44-2345-6789 | +91-98765-43210
+Office Hours  : Monday to Saturday, 9:00 AM – 5:00 PM
+
+-----------------------------------------------------------
+DEPARTMENT 1: ENGINEERING & TECHNOLOGY (B.Tech Programs)
+-----------------------------------------------------------
+All B.Tech programs are 4 years (8 semesters) in duration.
+Admission is through TNEA (Tamil Nadu Engineering Admissions) conducted by Anna University.
+
+General Eligibility for all B.Tech programs:
+  - Must have passed Class 12 (HSC) or equivalent from a recognized board.
+  - Compulsory subjects: Physics, Chemistry, and Mathematics (PCM).
+  - Minimum aggregate in PCM: 60% (55% for BC/MBC | 50% for SC/ST candidates).
+  - Must have a valid TNEA rank.
+  - Students from Arts stream are NOT eligible for B.Tech programs.
+
+---
+
+Program       : B.Tech Aeronautical Engineering
+Seats         : 60
+Annual Fee    : ₹1,10,000
+Key Subjects  : Aerodynamics, Aircraft Structures, Propulsion Systems, Flight Mechanics,
+                Avionics, Aerospace Materials, Aircraft Maintenance.
+Career Paths  : Aerospace Engineer, Aircraft Maintenance Engineer, Defence R&D, ISRO, DRDO, HAL.
+Placement     : 78% | Avg Package: ₹5.8 LPA | Highest: ₹14 LPA
+
+---
+
+Program       : B.Tech Aerospace Engineering
+Seats         : 60
+Annual Fee    : ₹1,12,000
+Key Subjects  : Orbital Mechanics, Spacecraft Design, Rocket Propulsion, Satellite Systems,
+                Computational Fluid Dynamics, Control Systems, Space Mission Design.
+Career Paths  : Spacecraft Engineer, Satellite Systems Analyst, Aeronautical Researcher, ISRO.
+Placement     : 76% | Avg Package: ₹6.0 LPA | Highest: ₹15 LPA
+Note          : Aeronautical Engineering focuses on aircraft within Earth's atmosphere.
+                Aerospace Engineering covers both atmospheric aircraft and space vehicles
+                such as rockets and satellites. Students interested in space technology
+                should prefer Aerospace Engineering.
+
+---
+
+Program       : B.Tech Robotics and Automation Engineering
+Seats         : 60
+Annual Fee    : ₹1,05,000
+Key Subjects  : Robot Kinematics, Machine Vision, PLC Programming, Embedded Systems,
+                Artificial Intelligence, Industrial Automation, IoT.
+Career Paths  : Robotics Engineer, Automation Specialist, AI Integration Engineer, R&D.
+Placement     : 85% | Avg Package: ₹6.5 LPA | Highest: ₹16 LPA
+
+---
+
+Program       : B.Tech Civil Engineering
+Seats         : 120
+Annual Fee    : ₹85,000
+Key Subjects  : Structural Engineering, Geotechnical Engineering, Transportation Engineering,
+                Environmental Engineering, Surveying, Construction Management, Hydraulics.
+Career Paths  : Structural Engineer, Site Engineer, Urban Planner, Government PWD roles, TNHB.
+Placement     : 75% | Avg Package: ₹4.8 LPA | Highest: ₹11 LPA
+
+---
+
+Program       : B.Tech Mechatronics Engineering
+Seats         : 60
+Annual Fee    : ₹1,00,000
+Key Subjects  : Hydraulics & Pneumatics, Sensors & Actuators, CNC Machining, Embedded Systems,
+                Control Engineering, CAD/CAM, Robotics Integration.
+Career Paths  : Mechatronics Engineer, Automation Engineer, Product Design Engineer, R&D.
+Placement     : 82% | Avg Package: ₹5.5 LPA | Highest: ₹13 LPA
+
+---
+
+Program       : B.Tech Mechanical Engineering
+Seats         : 120
+Annual Fee    : ₹88,000
+Key Subjects  : Thermodynamics, Fluid Mechanics, Manufacturing Processes, Machine Design,
+                Heat Transfer, Finite Element Analysis, Industrial Engineering.
+Career Paths  : Mechanical Engineer, Design Engineer, Production Engineer, Core PSU roles.
+Placement     : 80% | Avg Package: ₹5.2 LPA | Highest: ₹12 LPA
+
+---
+
+Program       : B.Tech Electrical and Electronics Engineering (EEE)
+Seats         : 60
+Annual Fee    : ₹90,000
+Key Subjects  : Power Systems, Control Systems, Electrical Machines, Power Electronics,
+                Renewable Energy Systems, Microcontrollers, Smart Grid Technology.
+Career Paths  : Electrical Engineer, Power Systems Engineer, TNEB, Core PSU roles (BHEL, NTPC).
+Placement     : 80% | Avg Package: ₹5.4 LPA | Highest: ₹12 LPA
+
+---
+
+Program       : B.Tech Electronics and Communication Engineering (ECE)
+Seats         : 120
+Annual Fee    : ₹90,000
+Key Subjects  : Digital Signal Processing, VLSI Design, Microprocessors, Communication Systems,
+                Embedded Systems, IoT, Antenna Design.
+Career Paths  : Electronics Engineer, VLSI Design Engineer, Telecom Engineer, Hardware Engineer.
+Placement     : 86% | Avg Package: ₹5.8 LPA | Highest: ₹16 LPA
+
+---
+
+Program       : B.Tech Computer Science and Engineering (CSE)
+Seats         : 180
+Annual Fee    : ₹95,000
+Key Subjects  : Data Structures, Operating Systems, Database Management, Computer Networks,
+                Machine Learning, Cloud Computing, Software Engineering.
+Specializations available in 3rd and 4th year:
+  - Artificial Intelligence & Machine Learning
+  - Cybersecurity
+  - Cloud Computing
+  - Full Stack Development
+Career Paths  : Software Engineer, Data Scientist, Cloud Architect, AI Engineer, Product Manager.
+Placement     : 94% | Avg Package: ₹7.2 LPA | Highest: ₹22 LPA
+
+---
+
+Program       : B.Tech Information Technology (IT)
+Seats         : 120
+Annual Fee    : ₹92,000
+Key Subjects  : Web Technologies, Software Engineering, Data Analytics, Cyber Security,
+                Mobile App Development, DevOps, Blockchain.
+Career Paths  : Software Developer, IT Consultant, Data Analyst, System Analyst.
+Placement     : 91% | Avg Package: ₹6.8 LPA | Highest: ₹20 LPA
+
+-----------------------------------------------------------
+DEPARTMENT 2: ENGINEERING & TECHNOLOGY (M.Tech Programs)
+-----------------------------------------------------------
+All M.Tech programs are 2 years (4 semesters) in duration.
+
+General Eligibility for all M.Tech programs:
+  - B.E./B.Tech in the relevant or related discipline from a recognized university.
+  - Minimum aggregate: 55% (50% for reserved category candidates).
+  - Valid TANCET or GATE score is mandatory.
+  - Shortlisted candidates will be called for a counselling interview.
+  - GATE-qualified candidates are eligible for MHRD scholarship of ₹12,400 per month.
+
+---
+
+Program       : M.Tech Aeronautical Engineering
+Seats         : 18
+Annual Fee    : ₹80,000
+Eligibility   : B.E./B.Tech in Aeronautical, Aerospace, or Mechanical Engineering.
+Focus Areas   : Advanced Aerodynamics, Composite Structures, UAV Technology, CFD Simulation.
+
+---
+
+Program       : M.Tech Mechanical Engineering
+Seats         : 18
+Annual Fee    : ₹75,000
+Eligibility   : B.E./B.Tech in Mechanical, Mechatronics, or Manufacturing Engineering.
+Focus Areas   : Advanced Manufacturing, Thermal Engineering, CAD/CAM, Finite Element Analysis.
+
+---
+
+Program       : M.Tech Computer Science and Engineering
+Seats         : 30
+Annual Fee    : ₹80,000
+Eligibility   : B.E./B.Tech in CSE, IT, or related field.
+Focus Areas   : Advanced Algorithms, AI & Deep Learning, Big Data Analytics, Network Security.
+
+---
+
+Program       : M.Tech Civil Engineering
+Seats         : 18
+Annual Fee    : ₹75,000
+Eligibility   : B.E./B.Tech in Civil Engineering.
+Focus Areas   : Structural Analysis, Environmental Engineering, Remote Sensing, GIS Mapping.
+
+---
+
+Program       : M.Tech Electrical and Electronics Engineering (EEE)
+Seats         : 18
+Annual Fee    : ₹78,000
+Eligibility   : B.E./B.Tech in EEE, ECE, or related field.
+Focus Areas   : Power System Protection, Smart Grid Technology, Renewable Energy, Electric Vehicles.
+
+-----------------------------------------------------------
+DEPARTMENT 3: ARTS & SCIENCE (B.Sc Programs)
+-----------------------------------------------------------
+All B.Sc programs are 3 years (6 semesters) in duration.
+Admission is merit-based on Class 12 marks. No entrance exam required.
+
+---
+
+Program       : B.Sc Computer Science
+Seats         : 60
+Annual Fee    : ₹45,000
+Eligibility   : Passed Class 12 in any stream | Minimum 50% aggregate.
+                Students with Mathematics or Computer Science in Class 12 are preferred.
+Key Subjects  : C Programming, Python, Java, Data Structures, DBMS, Web Development, OOP.
+Career Paths  : Junior Software Developer, Technical Support, IT industry, MCA/M.Sc CS (PG).
+
+---
+
+Program       : B.Sc Physics
+Seats         : 40
+Annual Fee    : ₹35,000
+Eligibility   : Passed Class 12 with Physics and Mathematics | Minimum 50% aggregate.
+Key Subjects  : Classical Mechanics, Electromagnetism, Optics, Quantum Mechanics, Nuclear Physics.
+Career Paths  : Research Scientist, Teaching, Defence, M.Sc Physics (PG).
+
+---
+
+Program       : B.Sc Chemistry
+Seats         : 40
+Annual Fee    : ₹35,000
+Eligibility   : Passed Class 12 with Chemistry and Mathematics/Biology | Minimum 50% aggregate.
+Key Subjects  : Organic Chemistry, Inorganic Chemistry, Analytical Chemistry, Biochemistry.
+Career Paths  : Lab Analyst, Pharmaceutical Industry, Research, Teaching, M.Sc Chemistry (PG).
+
+---
+
+Program       : B.Sc Mathematics
+Seats         : 40
+Annual Fee    : ₹35,000
+Eligibility   : Passed Class 12 with Mathematics as a compulsory subject | Minimum 50% aggregate.
+Key Subjects  : Calculus, Algebra, Statistics, Number Theory, Discrete Mathematics, Operations Research.
+Career Paths  : Data Analyst, Banking, Teaching, M.Sc Maths/Data Science (PG).
+
+---
+
+Program       : BCA (Bachelor of Computer Applications)
+Seats         : 60
+Annual Fee    : ₹48,000
+Eligibility   : Passed Class 12 in any stream | Minimum 50% aggregate.
+                Mathematics in Class 12 is preferred but not mandatory.
+Key Subjects  : Programming in C/C++, Java, Web Design, Software Engineering, Networking, DBMS.
+Career Paths  : Software Developer, Web Developer, Mobile App Developer, MCA (PG).
+
+-----------------------------------------------------------
+DEPARTMENT 4: ARTS & SCIENCE (M.Sc Programs)
+-----------------------------------------------------------
+All M.Sc programs are 2 years (4 semesters) in duration.
+Admission is through a college-level entrance test followed by a personal interview.
+
+---
+
+Program       : M.Sc Mathematics
+Seats         : 25
+Annual Fee    : ₹42,000
+Eligibility   : B.Sc Mathematics with minimum 50% aggregate.
+Focus Areas   : Real Analysis, Complex Analysis, Graph Theory, Mathematical Modeling, Topology.
+
+---
+
+Program       : M.Sc Computer Science
+Seats         : 30
+Annual Fee    : ₹52,000
+Eligibility   : B.Sc Computer Science or BCA with minimum 50% aggregate.
+Focus Areas   : Advanced Java, Machine Learning, Cloud Computing, Software Testing, AI.
+
+---
+
+Program       : M.Sc Physics
+Seats         : 25
+Annual Fee    : ₹40,000
+Eligibility   : B.Sc Physics with minimum 50% aggregate.
+Focus Areas   : Advanced Quantum Mechanics, Solid State Physics, Spectroscopy, Nanotechnology.
+
+---
+
+Program       : M.Sc Data Science
+Seats         : 30
+Annual Fee    : ₹68,000
+Eligibility   : B.Sc in Mathematics, Statistics, Computer Science, or Physics.
+                B.Tech/B.E. graduates in any discipline are also eligible.
+                Basic knowledge of Python or R is preferred but not mandatory.
+Focus Areas   : Machine Learning, Deep Learning, Big Data Analytics, Python, Tableau, NLP, SQL.
+Career Paths  : Data Analyst, Data Scientist, ML Engineer, AI Engineer, Business Analyst.
+
+---
+
+Program       : MCA (Master of Computer Applications)
+Seats         : 30
+Annual Fee    : ₹58,000
+Eligibility   : BCA, B.Sc Computer Science, B.Sc IT, or any Bachelor's degree with
+                Mathematics at 10+2 or degree level | Minimum 50% aggregate.
+Focus Areas   : Advanced Programming, Software Development, Database Administration,
+                Cybersecurity, Project Management, Full Stack Development.
+Career Paths  : Software Engineer, Application Developer, System Analyst, IT Manager.
+
+-----------------------------------------------------------
+DEPARTMENT 5: COMMERCE & MANAGEMENT
+-----------------------------------------------------------
+
+Program       : B.Com (Bachelor of Commerce)
+Duration      : 3 Years (6 Semesters)
+Seats         : 120
+Annual Fee    : ₹35,000
+Eligibility   : Passed Class 12 in Commerce or any stream | Minimum 45% aggregate.
+Key Subjects  : Accountancy, Business Law, Taxation, Financial Management, Auditing, Economics.
+Career Paths  : Accountant, Tax Consultant, Banking, CA Foundation, M.Com (PG).
+
+---
+
+Program       : M.Com (Master of Commerce)
+Duration      : 2 Years (4 Semesters)
+Seats         : 40
+Annual Fee    : ₹42,000
+Eligibility   : B.Com or BBA with minimum 50% aggregate.
+                Admission through college-level entrance test + personal interview.
+Focus Areas   : Advanced Accounting, Corporate Finance, Taxation, E-Commerce, Research Methods.
+Career Paths  : Senior Accountant, Finance Manager, CA/CMA Intermediate, Academician.
+
+---
+
+Program       : MBA (Master of Business Administration)
+Duration      : 2 Years (4 Semesters)
+Seats         : 120
+Annual Fee    : ₹1,10,000
+Eligibility   : Any Bachelor's degree (10+2+3 or 10+2+4) with minimum 50% aggregate.
+                Valid TANCET, CAT, MAT, or XAT score is preferred.
+                Work experience is an advantage but not mandatory for fresh graduates.
+Specializations:
+  - Marketing Management
+  - Financial Management
+  - Human Resource Management
+  - Operations Management
+  - Business Analytics & Data Science
+  - International Business
+Career Paths  : Business Analyst, Marketing Manager, HR Executive, Operations Manager,
+                Product Manager, Management Consultant.
+Placement     : 88% | Avg Package: ₹7.5 LPA | Highest: ₹18 LPA
+
+-----------------------------------------------------------
+ADMISSION PROCESS
+-----------------------------------------------------------
+
+For B.Tech Programs:
+  Step 1 : Register on the TNEA portal (tneaonline.org) and obtain your TNEA rank.
+  Step 2 : Fill Greenfield College preference during TNEA counselling.
+  Step 3 : Seat allotted based on TNEA rank and seat availability.
+  Step 4 : Report to college with original documents within the stipulated date.
+  Step 5 : Pay the tuition fee and confirm your seat.
+
+For M.Tech Programs:
+  Step 1 : Apply online at www.greenfieldcollege.edu.in/admissions.
+  Step 2 : Upload TANCET/GATE scorecard and academic documents.
+  Step 3 : Shortlisted candidates are called for a personal interview.
+  Step 4 : Merit list published based on entrance score + interview performance.
+  Step 5 : Pay fee and confirm admission.
+
+For B.Sc / BCA / B.Com Programs:
+  Step 1 : Apply online at www.greenfieldcollege.edu.in/admissions.
+  Step 2 : Upload Class 12 marksheet and required documents.
+  Step 3 : Admission offered on merit based on Class 12 aggregate.
+  Step 4 : Pay fee and confirm your admission.
+
+For M.Sc / MCA / M.Com Programs:
+  Step 1 : Apply online at www.greenfieldcollege.edu.in/admissions.
+  Step 2 : Appear for the college-level entrance test.
+  Step 3 : Attend personal interview (shortlisted candidates only).
+  Step 4 : Pay fee and confirm admission upon selection.
+
+For MBA Program:
+  Step 1 : Apply online at www.greenfieldcollege.edu.in/admissions.
+  Step 2 : Submit valid CAT / MAT / TANCET / XAT scorecard.
+  Step 3 : Group Discussion (GD) + Personal Interview (PI).
+  Step 4 : Merit list published. Pay fee and confirm admission.
+
+-----------------------------------------------------------
+DOCUMENTS REQUIRED AT THE TIME OF ADMISSION
+-----------------------------------------------------------
+  - Class 10 (SSLC) Marksheet and Certificate
+  - Class 12 (HSC) Marksheet and Certificate
+  - Transfer Certificate (TC) from previous institution
+  - Community Certificate (issued by Tahsildar)
+  - Conduct Certificate from previous institution
+  - Passport-size photographs – 6 copies
+  - Aadhar Card (original + photocopy)
+  - TNEA Allotment Letter (for B.Tech students)
+  - Entrance exam scorecard: TANCET / GATE / CAT / MAT (wherever applicable)
+  - Undergraduate Degree Certificate + all semester marksheets (for PG admissions)
+
+-----------------------------------------------------------
+IMPORTANT DATES – 2025–2026
+-----------------------------------------------------------
+Application Portal Opens            : April 1, 2025
+Last Date – UG Applications         : June 15, 2025
+Last Date – PG Applications         : June 20, 2025
+College Entrance Test (PG Programs) : June 28, 2025
+PG Personal Interview Dates         : July 5–12, 2025
+TNEA Counselling                    : July 2025 (Anna University schedule)
+UG Merit List (Arts/Science/Com)    : July 10, 2025
+Admission Confirmation Deadline     : July 25, 2025
+Commencement of Classes             : August 4, 2025
+
+-----------------------------------------------------------
+SCHOLARSHIPS & FINANCIAL AID
+-----------------------------------------------------------
+1. Government of Tamil Nadu SC/ST Scholarship
+   Full tuition fee waiver for SC/ST students in all UG and PG programs.
+
+2. First Graduate Scholarship
+   50% fee waiver for students who are the first in their family to attend college.
+   Applicable for UG programs only. Requires a self-declaration affidavit.
+
+3. Merit Scholarship
+   Top 3 TNEA rank holders admitted to each Engineering department receive a 25% fee waiver.
+   Renewable annually based on academic performance (minimum CGPA 8.0 required).
+
+4. Sports Achievement Scholarship
+   Up to 50% fee waiver for students with state or national-level sports achievements.
+   Requires achievement certificates and a recommendation from the Sports Department.
+
+5. Management Need-Based Scholarship
+   Offered by the college management for economically weaker students.
+   Apply separately with income certificate (annual family income below ₹3 LPA).
+   Limited seats available. Purely at the management's discretion.
+
+6. Girl Child Scholarship
+   Additional 10% fee concession for female students enrolled in Engineering programs.
+
+-----------------------------------------------------------
+HOSTEL & CAMPUS FACILITIES
+-----------------------------------------------------------
+Hostel:
+  - Separate hostels for male and female students located on campus.
+  - Annual hostel fee: ₹72,000 per year (includes accommodation and all meals).
+  - Wi-Fi enabled rooms | 24-hour security | Dedicated warden for each block.
+  - CCTV surveillance | Visitor entry only with prior permission.
+
+Campus Facilities:
+  - Central Library with 75,000+ books, journals, and digital e-resources
+    (IEEE Xplore, Springer, JSTOR access).
+  - Specialized Labs: AI & Robotics Lab, Aerospace Simulation Lab, VLSI Design Lab,
+    Chemistry Lab, Physics Lab, Computer Labs (500+ systems), Electronics Lab.
+  - Sports Complex: Cricket ground, football field, basketball court,
+    indoor badminton courts, table tennis, fully equipped gym.
+  - Cafeteria serving vegetarian and non-vegetarian meals.
+  - Medical room with resident nurse; consulting doctor visits twice a week.
+  - Entrepreneurship Cell and Innovation Hub for student startups.
+  - Transportation: College buses from Tambaram, Velachery, Guindy, Adyar,
+    OMR (Perungudi, Thoraipakkam, Karapakkam), and Sholinganallur.
+
+-----------------------------------------------------------
+PLACEMENT & INDUSTRY CONNECTIONS
+-----------------------------------------------------------
+The Training & Placement Cell maintains active relationships with 200+ companies.
+
+Top Recruiters:
+  Engineering & IT : TCS, Infosys, Wipro, Cognizant, HCL, Zoho, Freshworks, Amazon,
+                     L&T, DRDO, HAL, Bosch, Honeywell, Siemens, Capgemini.
+  Management & MBA : Deloitte, KPMG, HDFC Bank, Axis Bank, Bajaj Finserv, Asian Paints,
+                     Hindustan Unilever, ITC.
+  Arts & Science   : Accenture, Mphasis, CSS Corp, NIIT Technologies, Hexaware.
+
+Placement Highlights (2024–25):
+  Overall Placement Rate : 87%
+  Highest Package        : ₹22 LPA (CSE – Amazon)
+  Average Package (Engg) : ₹6.2 LPA
+  Average Package (MBA)  : ₹7.5 LPA
+  Students placed in MNCs: 340+
+
+-----------------------------------------------------------
+FREQUENTLY ASKED QUESTIONS
+-----------------------------------------------------------
+
+Q: Can a student from an Arts stream apply for B.Tech?
+A: No. B.Tech programs strictly require Physics, Chemistry, and Mathematics (PCM) in
+   Class 12. Students from the Arts stream are not eligible for any B.Tech program.
+
+Q: Can an Arts stream student apply for B.Sc Computer Science or BCA?
+A: Yes. B.Sc Computer Science and BCA are open to students from any stream who have
+   passed Class 12 with a minimum of 50% aggregate.
+
+Q: What is the difference between B.Tech Aeronautical and B.Tech Aerospace Engineering?
+A: Aeronautical Engineering focuses on aircraft that fly within Earth's atmosphere such
+   as planes, helicopters, and UAVs. Aerospace Engineering has a broader scope covering
+   both atmospheric aircraft and space vehicles like rockets, satellites, and spacecraft.
+   Students interested in space technology or ISRO careers should prefer Aerospace Engineering.
+
+Q: Is there a management quota for B.Tech programs?
+A: Yes. 15% of seats in B.Tech programs are available under management quota, filled
+   directly by the college based on merit and availability. Contact the admissions office.
+
+Q: Is GATE mandatory for M.Tech admission?
+A: GATE is not mandatory but is strongly preferred and gives priority in merit ranking.
+   TANCET is the minimum requirement. GATE-qualified students may also be eligible for
+   an MHRD scholarship of ₹12,400 per month during the program.
+
+Q: What is the eligibility for M.Sc Data Science?
+A: B.Sc in Mathematics, Statistics, Computer Science, or Physics. B.Tech/B.E. graduates
+   in any discipline are also eligible. Basic knowledge of Python or R is preferred
+   but not a mandatory requirement for admission.
+
+Q: Is work experience required for MBA?
+A: No. Fresh graduates are welcome to apply for MBA. However, candidates with relevant
+   work experience are given preference during the GD and PI rounds.
+
+Q: Is there a lateral entry option into B.Tech?
+A: Yes. Diploma holders can join B.Tech directly in the second year (3rd semester)
+   through TNEA Lateral Entry. Lateral entry seats are 10% of the sanctioned intake.
+
+Q: Can NRI or foreign students apply?
+A: Yes. NRI quota seats (5% of intake) are available in select programs. Contact the
+   admissions office at admissions@greenfieldcollege.edu.in for NRI procedures.
+
+Q: What is the medium of instruction?
+A: English is the medium of instruction for all programs across all departments.
+
+Q: Which entrance exams does the college accept?
+A: B.Tech – TNEA | M.Tech – TANCET or GATE | MBA – CAT, MAT, TANCET, or XAT.
+   For M.Sc, MCA, and M.Com, the college conducts its own entrance test.
+   B.Sc, BCA, and B.Com admissions are purely merit-based on Class 12 marks.
+
+Q: What if I have not yet received my Class 12 results?
+A: Students awaiting Class 12 results can apply provisionally. Admission will be
+   confirmed only after the original marksheet is submitted to the admissions office.
+
+Q: How do I check my application status?
+A: Log in to your applicant portal at www.greenfieldcollege.edu.in/admissions
+   using your registered email ID and application number.
+
+-----------------------------------------------------------
+CONTACT INFORMATION
+-----------------------------------------------------------
+Admissions Office:
+Greenfield College of Arts, Science, Technology & Management
+No. 45, IT Expressway, Sholinganallur, Chennai – 600119
+
+Phone         : +91-44-2345-6789 | +91-98765-43210
+Email         : admissions@greenfieldcollege.edu.in
+Website       : www.greenfieldcollege.edu.in
+Office Hours  : Monday to Saturday, 9:00 AM – 5:00 PM
+
+Department-Specific Email Contacts:
+  Engineering Admissions   : engineering.admissions@greenfieldcollege.edu.in
+  Arts & Science           : artsscience.admissions@greenfieldcollege.edu.in
+  Commerce & Management    : management.admissions@greenfieldcollege.edu.in
+  Hostel Enquiries         : hostel@greenfieldcollege.edu.in
+  Placement Cell           : placements@greenfieldcollege.edu.in
+=============================================================
